@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Mobile Intern Test</string>
+    <string name="icon_search">icon_search</string>
+    <string name="enter_keyword">Enter keyword</string>
+    <string name="img_clear">img clear</string>
+    <string name="img_location_pin">img_location_pin</string>
+    <string name="btn_directions">Directions button</string>
+</resources>

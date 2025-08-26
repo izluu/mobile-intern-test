@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="70dp"
+    android:orientation="horizontal"
+    android:layout_marginTop="5dp"
+    android:padding="5dp">
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/location_pin_svgrepo_com"
+        android:contentDescription="@string/img_location_pin"/>
+    <TextView
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:textSize="23dp"
+        android:text="location"
+        android:id="@+id/tv_location"
+        android:layout_marginStart="5dp"/>
+    <ImageView
+        android:id="@+id/btn_directions"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:focusable="true"
+        android:src="@drawable/directions_svgrepo_com"
+        android:clickable="true"
+        android:background="@drawable/button_pressed_selector"
+        android:padding="8dp"
+        android:contentDescription="@string/btn_directions"/>
+
+</LinearLayout>
